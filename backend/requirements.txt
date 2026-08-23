@@ -1,0 +1,11 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+httpx==0.28.1
+pydantic==2.10.4
+pydantic-settings==2.7.1
+aiosqlite==0.20.0
+python-multipart==0.0.20
+orjson==3.10.13
+cachetools==5.5.0
+python-dateutil==2.9.0.post0
+rapidfuzz==3.11.0
